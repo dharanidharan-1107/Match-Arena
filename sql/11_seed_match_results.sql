@@ -1,0 +1,49 @@
+-- ============================================================================
+-- File: 11_seed_match_results.sql
+-- Description: Seeds 40 match results for completed matches (matches 1-40).
+-- Date: 2026-11-18
+-- ============================================================================
+
+USE MatchArenaDB;
+
+INSERT INTO match_result (match_id, winner_id, loser_id, winner_score, loser_score, duration_seconds, completed_at) VALUES
+(1, 1, 2, 16, 12, 1500, NOW() - INTERVAL 215 MINUTE),
+(2, 3, 4, 15, 9, 1800, NOW() - INTERVAL 200 MINUTE),
+(3, 6, 5, 21, 18, 900, NOW() - INTERVAL 205 MINUTE),
+(4, 7, 8, 25, 21, 1500, NOW() - INTERVAL 185 MINUTE),
+(5, 9, 10, 15, 8, 1800, NOW() - INTERVAL 170 MINUTE),
+(6, 11, 12, 18, 14, 1800, NOW() - INTERVAL 165 MINUTE),
+(7, 14, 13, 20, 17, 1800, NOW() - INTERVAL 160 MINUTE),
+(8, 15, 16, 15, 11, 1500, NOW() - INTERVAL 160 MINUTE),
+(9, 17, 18, 22, 19, 1800, NOW() - INTERVAL 150 MINUTE),
+(10, 20, 19, 25, 23, 2100, NOW() - INTERVAL 140 MINUTE),
+(11, 21, 22, 16, 10, 1200, NOW() - INTERVAL 150 MINUTE),
+(12, 23, 24, 15, 13, 1800, NOW() - INTERVAL 135 MINUTE),
+(13, 26, 25, 21, 15, 1800, NOW() - INTERVAL 130 MINUTE),
+(14, 27, 28, 15, 7, 1200, NOW() - INTERVAL 135 MINUTE),
+(15, 29, 30, 24, 20, 1500, NOW() - INTERVAL 125 MINUTE),
+(16, 31, 32, 18, 16, 1800, NOW() - INTERVAL 115 MINUTE),
+(17, 34, 33, 15, 12, 1200, NOW() - INTERVAL 120 MINUTE),
+(18, 35, 36, 20, 14, 1800, NOW() - INTERVAL 105 MINUTE),
+(19, 37, 38, 25, 22, 1800, NOW() - INTERVAL 100 MINUTE),
+(20, 40, 39, 16, 11, 1200, NOW() - INTERVAL 105 MINUTE),
+(21, 41, 42, 21, 19, 1500, NOW() - INTERVAL 95 MINUTE),
+(22, 43, 44, 15, 8, 1800, NOW() - INTERVAL 85 MINUTE),
+(23, 46, 45, 18, 13, 1200, NOW() - INTERVAL 90 MINUTE),
+(24, 47, 48, 22, 17, 1800, NOW() - INTERVAL 75 MINUTE),
+(25, 49, 50, 25, 24, 1800, NOW() - INTERVAL 70 MINUTE),
+(26, 51, 52, 15, 10, 1200, NOW() - INTERVAL 75 MINUTE),
+(27, 54, 53, 20, 16, 1500, NOW() - INTERVAL 65 MINUTE),
+(28, 55, 56, 17, 12, 1800, NOW() - INTERVAL 55 MINUTE),
+(29, 57, 58, 21, 18, 1200, NOW() - INTERVAL 60 MINUTE),
+(30, 60, 59, 25, 21, 1800, NOW() - INTERVAL 45 MINUTE),
+(31, 61, 62, 16, 14, 1800, NOW() - INTERVAL 40 MINUTE),
+(32, 63, 64, 15, 9, 1200, NOW() - INTERVAL 45 MINUTE),
+(33, 66, 65, 22, 20, 1500, NOW() - INTERVAL 35 MINUTE),
+(34, 67, 68, 19, 15, 1800, NOW() - INTERVAL 25 MINUTE),
+(35, 69, 70, 15, 11, 1200, NOW() - INTERVAL 30 MINUTE),
+(36, 72, 71, 24, 19, 1500, NOW() - INTERVAL 20 MINUTE),
+(37, 73, 74, 25, 22, 1500, NOW() - INTERVAL 15 MINUTE),
+(38, 75, 76, 16, 13, 1200, NOW() - INTERVAL 15 MINUTE),
+(39, 78, 77, 21, 17, 1200, NOW() - INTERVAL 10 MINUTE),
+(40, 79, 80, 18, 15, 1200, NOW() - INTERVAL 5 MINUTE);
