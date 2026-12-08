@@ -7,17 +7,25 @@ import java.sql.SQLException;
 
 /**
  * Main application entry point for Match Arena.
- * Runs the Sprint 2 domain model demonstration by default and optionally checks
- * MySQL connectivity when invoked with --db.
+ * Runs the Sprint 3 simulation demo by default; supports --sprint2, --all, and --db flags.
  */
 public class MainApp {
 
     public static void main(String[] args) {
         System.out.println("Match Arena - Real-Time Multiplayer Matchmaking and Leaderboard System");
 
-        DomainModelDemo.runDemo();
+        String mode = (args != null && args.length > 0) ? args[0] : "--sprint3";
 
-        if (args != null && args.length > 0 && "--db".equalsIgnoreCase(args[0])) {
+        if ("--sprint2".equalsIgnoreCase(mode)) {
+            DomainModelDemo.runDemo();
+        } else if ("--all".equalsIgnoreCase(mode)) {
+            DomainModelDemo.runDemo();
+            SimulationDemo.runDemo();
+        } else {
+            SimulationDemo.runDemo();
+        }
+
+        if ("--db".equalsIgnoreCase(mode)) {
             checkDatabaseConnection();
         }
     }
